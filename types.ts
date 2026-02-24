@@ -1,5 +1,5 @@
 
-export type Topic = 'Word' | 'Excel' | 'PowerPoint' | 'Navegação Defensiva' | 'Segurança & Malware' | 'Teoria Microsoft 365' | 'Microsoft Access' | 'Google Tools' | 'LGPD';
+export type Topic = 'Word' | 'Excel' | 'PowerPoint' | 'Navegação Defensiva' | 'Segurança & Malware' | 'Teoria Microsoft 365' | 'Microsoft Access' | 'Google Tools' | 'LGPD' | 'Aplicativos Essenciais';
 
 export interface Question {
   id: string;

@@ -8,9 +8,19 @@ interface ExamBuilderProps {
   selectedIds: string[];
   onToggleSelection: (id: string) => void;
   onSelectMultiple: (ids: string[]) => void;
+  onClearSelection: () => void;
 }
 
-const ExamBuilder: React.FC<ExamBuilderProps> = ({ isDarkMode, selectedIds, onToggleSelection, onSelectMultiple }) => {
+const shuffleArray = <T,>(array: T[]): T[] => {
+  const shuffled = [...array];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled;
+};
+
+const ExamBuilder: React.FC<ExamBuilderProps> = ({ isDarkMode, selectedIds, onToggleSelection, onSelectMultiple, onClearSelection }) => {
   const [filterTopic, setFilterTopic] = useState<Topic | 'Todos'>('Todos');
   const [showPreview, setShowPreview] = useState(false);
 
@@ -32,16 +42,44 @@ const ExamBuilder: React.FC<ExamBuilderProps> = ({ isDarkMode, selectedIds, onTo
     onSelectMultiple(filteredIds);
   };
 
-  const generateExamText = () => {
+  const getExamData = () => {
     const selectedQuestions = QUIZ_DATABASE.filter(q => selectedIds.includes(q.id));
-    return selectedQuestions.map((q, index) => {
-      const optionsText = q.options.map((opt, i) => `${String.fromCharCode(65 + i)}) ${opt}`).join('\n');
-      return `${index + 1}. ${q.question}\n${optionsText}\n`;
-    }).join('\n');
+    const shuffledQuestions = shuffleArray(selectedQuestions);
+    
+    return shuffledQuestions.map((q) => {
+      const originalCorrectOption = q.options[q.correctAnswer];
+      const shuffledOptions = shuffleArray(q.options);
+      const newCorrectIndex = shuffledOptions.indexOf(originalCorrectOption);
+      return {
+        question: q.question,
+        options: shuffledOptions,
+        correctLetter: String.fromCharCode(65 + newCorrectIndex)
+      };
+    });
   };
 
+  const finalExamText = useMemo(() => {
+    if (!showPreview) return "";
+    const data = getExamData();
+    let text = "AVALIAÇÃO DE INFORMÁTICA\n";
+    text += "Nome: ____________________________________________________ Data: ___/___/___\n\n";
+    
+    data.forEach((item, index) => {
+      const optionsText = item.options.map((opt, i) => `${String.fromCharCode(65 + i)}) ${opt}`).join('\n');
+      text += `${index + 1}. ${item.question}\n${optionsText}\n\n`;
+    });
+
+    text += "--- GABARITO ---\n";
+    data.forEach((item, index) => {
+      text += `${index + 1}: ${item.correctLetter}  `;
+      if ((index + 1) % 5 === 0) text += "\n";
+    });
+
+    return text;
+  }, [showPreview, selectedIds]);
+
   const copyToClipboard = () => {
-    navigator.clipboard.writeText(generateExamText());
+    navigator.clipboard.writeText(finalExamText);
     alert('Conteúdo copiado! Agora você pode colar no seu documento DOCX.');
   };
 
@@ -53,11 +91,18 @@ const ExamBuilder: React.FC<ExamBuilderProps> = ({ isDarkMode, selectedIds, onTo
             Gerador de Provas
           </h2>
           <p className={`mt-2 ${isDarkMode ? 'text-slate-400' : 'text-gray-500'}`}>
-            Crie o conteúdo textual para sua avaliação oficial de forma organizada.
+            Selecione exatamente 10 questões para gerar uma avaliação equilibrada.
           </p>
         </div>
         
         <div className="flex flex-wrap items-center gap-3">
+          <button 
+            onClick={onClearSelection}
+            className={`px-4 py-2 rounded-xl text-sm font-bold border transition-all ${isDarkMode ? 'border-red-900/30 hover:bg-red-900/20 text-red-400' : 'border-red-100 hover:bg-red-50 text-red-600'}`}
+          >
+            <i className="fas fa-trash-alt mr-2"></i>
+            Limpar Seleções
+          </button>
           <button 
             onClick={selectAllFiltered}
             className={`px-4 py-2 rounded-xl text-sm font-bold border transition-all ${isDarkMode ? 'border-slate-700 hover:bg-slate-800 text-slate-300' : 'border-gray-200 hover:bg-gray-50 text-gray-600'}`}
@@ -66,15 +111,15 @@ const ExamBuilder: React.FC<ExamBuilderProps> = ({ isDarkMode, selectedIds, onTo
           </button>
           <div className={`px-4 py-2 rounded-xl border flex items-center gap-2 font-bold ${isDarkMode ? 'bg-slate-800 border-slate-700 text-blue-400' : 'bg-white border-gray-200 text-blue-600 shadow-sm'}`}>
             <i className="fas fa-check-double"></i>
-            <span>{selectedIds.length} selecionadas</span>
+            <span>{selectedIds.length} / 10</span>
           </div>
           <button 
-            disabled={selectedIds.length === 0}
+            disabled={selectedIds.length !== 10}
             onClick={() => setShowPreview(true)}
             className={`px-6 py-2 rounded-xl font-bold transition-all transform active:scale-95 flex items-center gap-2
-              ${selectedIds.length === 0 ? 'bg-gray-300 cursor-not-allowed text-gray-500' : 'bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-500/30'}`}
+              ${selectedIds.length !== 10 ? 'bg-gray-300 cursor-not-allowed text-gray-500' : 'bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-500/30'}`}
           >
-            <i className="fas fa-eye"></i> Gerar Prévia
+            <i className="fas fa-file-export"></i> Gerar Prova (10 Q)
           </button>
         </div>
       </div>
@@ -152,7 +197,7 @@ const ExamBuilder: React.FC<ExamBuilderProps> = ({ isDarkMode, selectedIds, onTo
             
             <div className="p-6 overflow-y-auto flex-grow bg-slate-50 dark:bg-slate-950/50">
               <pre className={`whitespace-pre-wrap font-mono text-xs md:text-sm leading-relaxed p-6 rounded-2xl border shadow-inner ${isDarkMode ? 'bg-slate-900 border-slate-800 text-slate-300' : 'bg-white border-gray-200 text-gray-700'}`}>
-                {generateExamText() || 'Nenhuma questão selecionada.'}
+                {finalExamText || 'Nenhuma questão selecionada.'}
               </pre>
             </div>
 

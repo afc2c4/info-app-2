@@ -115,6 +115,10 @@ const App: React.FC = () => {
     });
   };
 
+  const handleClearSelection = () => {
+    setSelectedForExam([]);
+  };
+
   const renderTopicSelection = () => (
     <div className="max-w-4xl mx-auto px-4 py-12 text-center animate-in fade-in duration-700">
       <h2 className={`text-3xl md:text-4xl font-extrabold mb-4 ${isDarkMode ? 'text-white' : 'text-gray-900'}`}>
@@ -142,6 +146,7 @@ const App: React.FC = () => {
                 topic === 'LGPD' ? 'bg-teal-100 text-teal-600' :
                 topic === 'Teoria Microsoft 365' ? 'bg-indigo-100 text-indigo-600' :
                 topic === 'Microsoft Access' ? 'bg-red-50 text-red-700' :
+                topic === 'Aplicativos Essenciais' ? 'bg-amber-100 text-amber-600' :
                 'bg-gray-100 text-gray-600'}`}>
               <i className={
                 topic === 'Word' ? 'fas fa-file-word' : 
@@ -153,6 +158,7 @@ const App: React.FC = () => {
                 topic === 'LGPD' ? 'fas fa-user-shield' :
                 topic === 'Teoria Microsoft 365' ? 'fas fa-cloud' :
                 topic === 'Microsoft Access' ? 'fas fa-database' :
+                topic === 'Aplicativos Essenciais' ? 'fas fa-th' :
                 'fas fa-question'
               }></i>
             </div>
@@ -286,6 +292,7 @@ const App: React.FC = () => {
             selectedIds={selectedForExam}
             onToggleSelection={toggleSelectForExam}
             onSelectMultiple={handleSelectMultiple}
+            onClearSelection={handleClearSelection}
           />
         )}
       </main>

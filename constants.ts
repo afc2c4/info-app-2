@@ -1137,6 +1137,202 @@ export const QUIZ_DATABASE: Question[] = [
     correctAnswer: 1,
     explanation: 'Diferente do modo tradicional, não há necessidade de enviar anexos por e-mail.'
   },
+  {
+    id: 'gt11',
+    topic: 'Google Tools',
+    question: 'Qual ferramenta do Google Workspace corresponde ao Microsoft Excel para criar planilhas e analisar dados?',
+    options: [
+      'Google Slides',
+      'Google Docs',
+      'Google Sheets',
+      'Google Forms',
+      'Google Keep'
+    ],
+    correctAnswer: 2,
+    explanation: 'O Google Sheets é a ferramenta de planilhas do Google, equivalente ao Excel, permitindo cálculos e análise de dados.'
+  },
+  {
+    id: 'gt12',
+    topic: 'Google Tools',
+    question: 'Qual é a principal função do Google Gemini no ambiente de produtividade?',
+    options: [
+      'Gerenciar o armazenamento físico de servidores',
+      'Assistente de inteligência artificial generativa para criação de textos e automação',
+      'Substituir o sistema operacional Windows',
+      'Realizar o backup de fotos em alta resolução',
+      'Funcionar como antivírus integrado ao navegador Chrome'
+    ],
+    correctAnswer: 1,
+    explanation: 'O Gemini é a IA do Google que auxilia na criação de conteúdo, resumos e automação de tarefas repetitivas.'
+  },
+  {
+    id: 'gt13',
+    topic: 'Google Tools',
+    question: 'Qual característica diferencia o NotebookLM de outros modelos de linguagem?',
+    options: [
+      'Focado em edição de imagens',
+      'Utiliza documentos específicos carregados pelo usuário para gerar respostas',
+      'É o substituto do Microsoft Outlook',
+      'Funciona apenas em dispositivos móveis sem internet',
+      'Gera apenas planilhas financeiras complexas'
+    ],
+    correctAnswer: 1,
+    explanation: 'O NotebookLM foca em "Grounding", usando as fontes do próprio usuário para garantir respostas precisas e contextualizadas.'
+  },
+  {
+    id: 'gt14',
+    topic: 'Google Tools',
+    question: 'No Gmail, como é feita a organização de e-mails por categorias automáticas ou manuais?',
+    options: [
+      'Macros VBA',
+      'Tabelas Dinâmicas',
+      'Marcadores e Marcadores Inteligentes',
+      'Fórmulas matriciais',
+      'Slides Mestres'
+    ],
+    correctAnswer: 2,
+    explanation: 'O Gmail utiliza Marcadores (Labels) em vez de pastas, permitindo que um e-mail tenha múltiplas categorias simultâneas.'
+  },
+  {
+    id: 'gt15',
+    topic: 'Google Tools',
+    question: 'Ao comparar Google Apresentações com Microsoft PowerPoint, qual elemento mantém a identidade visual em todos os slides?',
+    options: [
+      'Layout de Transição',
+      'Tema ou Slide Mestre',
+      'Animação de Entrada',
+      'Notas do Orador',
+      'Verificação de Acessibilidade'
+    ],
+    correctAnswer: 1,
+    explanation: 'Assim como no PowerPoint, o Slide Mestre no Google Apresentações define o padrão visual de fontes e cores de toda a obra.'
+  },
+  {
+    id: 'gt16',
+    topic: 'Google Tools',
+    question: 'Qual a principal vantagem da integração do Gemini no Google Docs?',
+    options: [
+      'Aumentar a resolução de imagens',
+      'Auxiliar na redação, resumo e expansão de textos no documento',
+      'Excluir arquivos duplicados no Google Drive',
+      'Converter o documento em um arquivo de jogo executável',
+      'Gerenciar senhas de redes sociais'
+    ],
+    correctAnswer: 1,
+    explanation: 'A integração permite gerar rascunhos, reescrever parágrafos e resumir longos documentos diretamente na interface de edição.'
+  },
+  {
+    id: 'gt17',
+    topic: 'Google Tools',
+    question: 'Qual ferramenta do Google funciona como o OneDrive da Microsoft para armazenamento e organização?',
+    options: [
+      'Google Maps',
+      'Google Drive',
+      'Google Meet',
+      'Google Calendar',
+      'Google Play'
+    ],
+    correctAnswer: 1,
+    explanation: 'O Google Drive é o serviço de armazenamento em nuvem que centraliza todos os arquivos e pastas do usuário.'
+  },
+  {
+    id: 'gt18',
+    topic: 'Google Tools',
+    question: 'O NotebookLM é usado para "personalizar" o conhecimento. Isso significa que ele:',
+    options: [
+      'Cria sites públicos automaticamente',
+      'Limita o acesso a notícias globais',
+      'Gera insights com base nos documentos fornecidos pelo usuário',
+      'É um substituto para suporte técnico de hardware',
+      'É um editor de vídeo profissional baseado na nuvem'
+    ],
+    correctAnswer: 2,
+    explanation: 'Ele atua como um assistente de pesquisa que entende profundamente os arquivos (PDFs, textos) que você carrega nele.'
+  },
+  {
+    id: 'gt19',
+    topic: 'Google Tools',
+    question: 'No Google Workspace, o histórico de versões permite ao usuário:',
+    options: [
+      'Ver quem visitou o perfil do usuário no LinkedIn',
+      'Restaurar estados anteriores de um documento e identificar alterações',
+      'Aumentar a velocidade do processador do computador',
+      'Traduzir o documento para braille automaticamente',
+      'Apagar o histórico de navegação do Chrome'
+    ],
+    correctAnswer: 1,
+    explanation: 'O histórico de versões salva automaticamente todas as edições, permitindo voltar no tempo e ver quem alterou cada trecho.'
+  },
+  {
+    id: 'gt20',
+    topic: 'Google Tools',
+    question: 'Qual ferramenta do Google é equivalente ao Microsoft Teams para videochamadas e reuniões remotas?',
+    options: [
+      'Google Chat',
+      'Google Meet',
+      'Google Sites',
+      'Google Photos',
+      'Google Earth'
+    ],
+    correctAnswer: 1,
+    explanation: 'O Google Meet é a plataforma de videoconferência integrada ao Workspace para reuniões e transmissões ao vivo.'
+  },
+  {
+    id: 'gt21',
+    topic: 'Google Tools',
+    question: 'O que são "Gems" no Google Gemini?',
+    options: [
+      'Moedas virtuais para compra de aplicativos',
+      'Versões personalizadas do Gemini para tarefas específicas',
+      'Extensões de hardware',
+      'Fontes de texto exclusivas',
+      'Ícones decorativos'
+    ],
+    correctAnswer: 1,
+    explanation: 'Gems são versões customizadas da IA que você pode criar para atuar como especialistas em determinados assuntos ou tarefas.'
+  },
+  {
+    id: 'gt22',
+    topic: 'Google Tools',
+    question: 'No Gmail, a função "Adiar" (Snooze) serve para:',
+    options: [
+      'Bloquear um remetente',
+      'Apagar o e-mail após 24 horas',
+      'Remover o e-mail da caixa de entrada e fazê-lo reaparecer depois',
+      'Marcar o e-mail como spam',
+      'Enviar uma resposta automática de férias'
+    ],
+    correctAnswer: 2,
+    explanation: 'O Snooze ajuda na gestão da caixa de entrada, ocultando e-mails que não podem ser tratados agora para que voltem em um horário melhor.'
+  },
+  {
+    id: 'gt23',
+    topic: 'Google Tools',
+    question: 'Qual é a principal característica da computação em nuvem nas ferramentas Google?',
+    options: [
+      'Necessidade de salvar o arquivo manualmente',
+      'Acesso aos arquivos e edição de qualquer dispositivo com internet',
+      'Dependência de disquetes',
+      'Incompatibilidade com navegadores de terceiros',
+      'Uso exclusivo em computadores da marca Google'
+    ],
+    correctAnswer: 1,
+    explanation: 'A nuvem permite que o trabalho seja contínuo e colaborativo, sem depender de um hardware físico específico para acessar os dados.'
+  },
+  {
+    id: 'gt24',
+    topic: 'Google Tools',
+    question: 'Ao carregar um PDF de um livro no NotebookLM, a ferramenta é capaz de:',
+    options: [
+      'Criar uma nova capa para o livro',
+      'Gerar um guia de estudo e responder perguntas sobre o texto',
+      'Imprimir o livro em formato físico',
+      'Traduzir o livro para uma linguagem de programação',
+      'Vender cópias do livro na Google Play Store'
+    ],
+    correctAnswer: 1,
+    explanation: 'O NotebookLM analisa o conteúdo do PDF para criar resumos, glossários e responder dúvidas baseadas estritamente naquele texto.'
+  },
 
   // --- LGPD (10 Questões) ---
   {
@@ -1278,5 +1474,287 @@ export const QUIZ_DATABASE: Question[] = [
     ],
     correctAnswer: 1,
     explanation: 'As multas são pesadas para garantir que as empresas levem a privacidade a sério.'
+  },
+
+  // --- APLICATIVOS ESSENCIAIS (20 Questões) ---
+  {
+    id: 'ae1',
+    topic: 'Aplicativos Essenciais',
+    question: 'Qual tipo de software é especificamente desenhado para ajudar o usuário a realizar tarefas como processamento de texto, planilhas de cálculo ou navegação na internet, sendo a camada final com a qual o usuário interage diretamente?',
+    options: [
+      'Software de Sistema',
+      'Firmware',
+      'Software de Aplicação',
+      'Drivers',
+      'BIOS'
+    ],
+    correctAnswer: 2,
+    explanation: 'Softwares de aplicação são programas criados para que o usuário final execute tarefas específicas.'
+  },
+  {
+    id: 'ae2',
+    topic: 'Aplicativos Essenciais',
+    question: 'Os pacotes de escritório, como Microsoft Office ou Google Workspace, são considerados fundamentais. Qual é uma das competências transversais exigidas em praticamente todas as carreiras técnicas e administrativas relacionadas a essas ferramentas?',
+    options: [
+      'Habilidade de instalar e configurar a Placa-Mãe',
+      'Saber usar fórmulas em planilhas para análise de dados',
+      'Dominar a troca de HDDs por SSDs',
+      'Conhecer a arquitetura aberta do IBM PC',
+      'Entender o funcionamento do código binário'
+    ],
+    correctAnswer: 1,
+    explanation: 'O uso de planilhas para análise de dados é uma competência essencial no mercado de trabalho moderno.'
+  },
+  {
+    id: 'ae3',
+    topic: 'Aplicativos Essenciais',
+    question: 'Qual é a principal vantagem de um serviço de Armazenamento na Nuvem, como Google Drive, OneDrive ou Dropbox, para um estudante em termos de segurança e acesso ao trabalho?',
+    options: [
+      'Permite a criação de uma rede de área local (LAN)',
+      'Garante a eliminação completa de vírus e malware',
+      'Oferece backup automático e acesso a partir de qualquer dispositivo',
+      'Substitui a necessidade de um sistema operacional (SO)',
+      'Permite apenas a visualização de documentos, sem edição'
+    ],
+    correctAnswer: 2,
+    explanation: 'A nuvem garante que seus arquivos estejam seguros e acessíveis de qualquer lugar com internet.'
+  },
+  {
+    id: 'ae4',
+    topic: 'Aplicativos Essenciais',
+    question: 'Ferramentas de gestão como Trello, Notion e Todoist são úteis para estudantes técnicos. Qual método visual de organização de tarefas é usado por esses aplicativos para ajudar a visualizar o progresso de projetos?',
+    options: [
+      'Autenticação em dois fatores',
+      'Kanban',
+      'Phishing',
+      'Teletrabalho',
+      'Virtualização'
+    ],
+    correctAnswer: 1,
+    explanation: 'O Kanban utiliza cartões e colunas (A fazer, Fazendo, Feito) para organizar o fluxo de trabalho.'
+  },
+  {
+    id: 'ae5',
+    topic: 'Aplicativos Essenciais',
+    question: 'Qual é a principal função de um Software de Sistema, como Windows ou Linux, que o diferencia de um Software de Aplicação?',
+    options: [
+      'Ajudar o usuário a editar imagens e criar apresentações',
+      'Gerenciar os recursos de hardware e fornecer uma plataforma para os softwares de aplicação rodarem',
+      'Funcionar como um processador de texto avançado',
+      'Traduzir comandos da CPU para o monitor',
+      'Fornecer a licença de uso do código-fonte'
+    ],
+    correctAnswer: 1,
+    explanation: 'O sistema operacional gerencia o hardware e permite que outros programas funcionem.'
+  },
+  {
+    id: 'ae6',
+    topic: 'Aplicativos Essenciais',
+    question: 'Qual ferramenta de organização de trabalho é essencial para permitir aulas remotas, webinars e trabalho em equipe à distância, sendo importante para a participação efetiva no mercado de trabalho híbrido atual?',
+    options: [
+      'Gerenciadores de senhas',
+      'Antivírus',
+      'Ferramentas de videoconferência',
+      'Softwares de editoração eletrônica',
+      'Calculadoras eletrônicas'
+    ],
+    correctAnswer: 2,
+    explanation: 'Plataformas como Zoom e Meet são vitais para a comunicação em ambientes de trabalho remotos ou híbridos.'
+  },
+  {
+    id: 'ae7',
+    topic: 'Aplicativos Essenciais',
+    question: 'Qual é uma prática obrigatória e essencial de Segurança Digital para estudantes que possuem vida acadêmica e profissional online, conforme recomendado?',
+    options: [
+      'Usar a mesma senha para todos os serviços online',
+      'Não realizar atualizações de software',
+      'Compartilhar a senha com colegas de confiança',
+      'Usar gerenciadores de senhas e autenticação em dois fatores (2FA)',
+      'Desativar o firewall do sistema operacional'
+    ],
+    correctAnswer: 3,
+    explanation: 'O uso de 2FA e gerenciadores de senhas protege suas contas contra acessos não autorizados.'
+  },
+  {
+    id: 'ae8',
+    topic: 'Aplicativos Essenciais',
+    question: 'O que são Web Apps, dentro da categoria de aplicativos?',
+    options: [
+      'Softwares que só podem ser instalados em dispositivos móveis',
+      'Softwares gravados diretamente em um chip na placa-mãe (firmware)',
+      'Softwares acessados diretamente pelo navegador de internet',
+      'Softwares que exigem a compra de uma licença de uso proprietário',
+      'Softwares que se referem a assistentes digitais pessoais (PDAs)'
+    ],
+    correctAnswer: 2,
+    explanation: 'Web Apps rodam no navegador, sem necessidade de instalação tradicional no sistema.'
+  },
+  {
+    id: 'ae9',
+    topic: 'Aplicativos Essenciais',
+    question: 'Qual é a definição de um aplicativo (app) de forma geral, segundo o conteúdo?',
+    options: [
+      'O conjunto de instruções, códigos e programas que dizem ao hardware o que fazer',
+      'A parte física do computador que você pode tocar',
+      'Um software projetado para realizar um grupo específico de funções focado no usuário final',
+      'Um sistema que armazena dados permanentemente',
+      'O primeiro software a rodar quando você liga o PC'
+    ],
+    correctAnswer: 2,
+    explanation: 'Um aplicativo é um software com propósito específico para o usuário realizar uma tarefa.'
+  },
+  {
+    id: 'ae10',
+    topic: 'Aplicativos Essenciais',
+    question: 'O domínio de ferramentas de escritório é crucial para o trabalho administrativo. Qual é o foco do trabalho administrativo que se alterou com a digitalização dos escritórios?',
+    options: [
+      'A edição de documentos em máquinas de escrever',
+      'A análise e tomada de decisão estratégica',
+      'O preenchimento de arquivos de metal',
+      'A troca constante de válvulas eletrônicas',
+      'A organização de letras de chumbo manualmente'
+    ],
+    correctAnswer: 1,
+    explanation: 'A tecnologia liberou o administrativo de tarefas repetitivas para focar em decisões e análises.'
+  },
+  {
+    id: 'ae11',
+    topic: 'Aplicativos Essenciais',
+    question: 'Qual é o tipo de golpe de segurança digital que um estudante deve estar ciente, no qual os golpistas tentam roubar informações por e-mail?',
+    options: [
+      'Hardware',
+      'Firmware',
+      'Phishing',
+      'Criptografia',
+      'Kanban'
+    ],
+    correctAnswer: 2,
+    explanation: 'Phishing é a tentativa de obter dados sensíveis através de mensagens falsas e enganosas.'
+  },
+  {
+    id: 'ae12',
+    topic: 'Aplicativos Essenciais',
+    question: 'O que o uso de ferramentas de armazenamento na nuvem permite que vários colegas façam no mesmo documento simultaneamente?',
+    options: [
+      'Instalação de drivers',
+      'Colaboração em tempo real',
+      'Comutação automática',
+      'Troca de válvulas',
+      'Automação da força muscular'
+    ],
+    correctAnswer: 1,
+    explanation: 'A nuvem permite que várias pessoas editem o mesmo arquivo ao mesmo tempo, facilitando o trabalho em grupo.'
+  },
+  {
+    id: 'ae13',
+    topic: 'Aplicativos Essenciais',
+    question: 'Qual é o principal problema da pirataria de software, além de ser ilegal?',
+    options: [
+      'Aumento da velocidade do processador',
+      'Maior eficiência energética',
+      'Exposição a riscos de segurança, como vírus e roubo de dados',
+      'Barateamento dos custos do hardware',
+      'Simplificação do processo de boot'
+    ],
+    correctAnswer: 2,
+    explanation: 'Softwares piratas frequentemente contêm malwares que podem comprometer seus dados e o sistema.'
+  },
+  {
+    id: 'ae14',
+    topic: 'Aplicativos Essenciais',
+    question: 'O que é a autenticação em dois fatores (2FA) e por que é considerada uma prática obrigatória de segurança digital?',
+    options: [
+      'Um software que apenas edita documentos',
+      'Uma tecnologia para conectar cabos físicos em painéis',
+      'Um método de segurança que exige duas formas de verificação de identidade',
+      'Um tipo de memória de curto prazo (RAM)',
+      'Uma ferramenta para diagramar jornais e livros'
+    ],
+    correctAnswer: 2,
+    explanation: 'O 2FA adiciona uma camada extra de proteção, exigindo um código além da senha.'
+  },
+  {
+    id: 'ae15',
+    topic: 'Aplicativos Essenciais',
+    question: 'O que um bom software de edição de planilhas (como o Excel) permite que um estudante faça, que é considerado uma competência transversal importante?',
+    options: [
+      'Montar a arquitetura interna do computador',
+      'Usar fórmulas para análise de dados',
+      'Comandar o BIOS do sistema',
+      'Criar clones de PCs',
+      'Substituir a CPU pelo microprocessador'
+    ],
+    correctAnswer: 1,
+    explanation: 'Saber analisar dados com fórmulas é uma habilidade valorizada em quase todas as áreas profissionais.'
+  },
+  {
+    id: 'ae16',
+    topic: 'Aplicativos Essenciais',
+    question: 'O que são os aplicativos nativos, em contraste com os web apps e os híbridos?',
+    options: [
+      'Softwares acessados pelo navegador',
+      'Softwares instalados diretamente no dispositivo',
+      'Softwares que rodam apenas em supercomputadores',
+      'Softwares de código aberto (Open Source)',
+      'Softwares que só aceitam comandos de texto'
+    ],
+    correctAnswer: 1,
+    explanation: 'Aplicativos nativos são desenvolvidos para um sistema específico e instalados localmente.'
+  },
+  {
+    id: 'ae17',
+    topic: 'Aplicativos Essenciais',
+    question: 'Qual é o termo usado para o software onde o código é livre para qualquer pessoa estudar, modificar e distribuir?',
+    options: [
+      'Proprietário',
+      'Licenciado',
+      'Freeware',
+      'Open Source',
+      'Shareware'
+    ],
+    correctAnswer: 3,
+    explanation: 'O código aberto (Open Source) promove a colaboração e a transparência no desenvolvimento de software.'
+  },
+  {
+    id: 'ae18',
+    topic: 'Aplicativos Essenciais',
+    question: 'As ferramentas de gestão de projetos (como Trello e Notion) ajudam o estudante técnico a se manter organizado digitalmente, o que, segundo o texto, aumenta a eficiência e é uma habilidade valorizada por empregadores em qual contexto?',
+    options: [
+      'Manutenção de válvulas eletrônicas',
+      'Gestão de projetos reais',
+      'Diagramação de jornais',
+      'Criação de códigos binários complexos',
+      'Soldagem de transistores'
+    ],
+    correctAnswer: 1,
+    explanation: 'Saber gerenciar projetos e tarefas é fundamental para a produtividade em qualquer carreira.'
+  },
+  {
+    id: 'ae19',
+    topic: 'Aplicativos Essenciais',
+    question: 'Qual é o foco do usuário final ao utilizar um Software de Aplicação, como um editor de texto?',
+    options: [
+      'Gerenciar os recursos da memória RAM',
+      'Realizar um grupo específico de funções',
+      'Controlar o fluxo de eletricidade nas válvulas',
+      'Programar em linguagens de baixo nível',
+      'Traduzir comandos para o driver'
+    ],
+    correctAnswer: 1,
+    explanation: 'O usuário usa o aplicativo para realizar seu trabalho, não para gerenciar o hardware.'
+  },
+  {
+    id: 'ae20',
+    topic: 'Aplicativos Essenciais',
+    question: 'No contexto da utilização de videoconferência (Zoom, Google Meet), qual é uma habilidade digital essencial que o estudante deve dominar para a participação efetiva, além de saber usar a plataforma?',
+    options: [
+      'Conhecer a velocidade do Gigahertz da CPU',
+      'Dominar a arquitetura open source',
+      'A etiqueta digital (uso de microfone, câmera, compartilhamento de tela)',
+      'Configurar a prioridade de boot do BIOS',
+      'Trocar a fonte de alimentação do computador'
+    ],
+    correctAnswer: 2,
+    explanation: 'A etiqueta digital garante uma comunicação profissional e respeitosa em ambientes virtuais.'
   }
 ];
